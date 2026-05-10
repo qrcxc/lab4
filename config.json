@@ -1,0 +1,7 @@
+{
+    "file_name": "variant7.txt",
+    "target_language": "ka",
+    "module": "deeptr",
+    "output": "file",
+    "max_sentences": 4
+}

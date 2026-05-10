@@ -1,0 +1,7 @@
+# Ігноруємо папку віртуального середовища (заміни kotigoroh на своє прізвище, якщо воно інше)
+kotigoroh/
+
+# Ігноруємо кеш Python
+__pycache__/
+my_trans_pack/__pycache__/
+*.pyc
